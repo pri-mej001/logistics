@@ -1,12 +1,16 @@
 # Logistics — Supply Chain 360
 
-This private repository contains the Supply Chain 360 project snapshot from Dropbox.
+This public repository contains the Supply Chain 360 project snapshot from Dropbox.
+
+## Power BI dashboard preview
+
+![Executive Overview dashboard in Power BI Desktop](Screenshot%202026-11-17%20205007.png)
+
+The Executive Overview presents key order, delivery, on-time performance and revenue metrics.
 
 ## Download the full project
 
-Download and extract the complete 74-file folder snapshot from the [v1.0.0 release](https://github.com/pri-mej001/logistics/releases/download/v1.0.0/logistics-dropbox-2026-12-03.zip). It includes the Power BI report, notebooks, source and cleaned datasets, exports, requirements, definitions, and project brief.
-
-The Power BI report in the archive is `SupplyChain360.pbix`.
+Download and extract the complete 74-file folder snapshot from the [v1.0.0 release](https://github.com/pri-mej001/logistics/releases/download/v1.0.0/logistics-dropbox-2026-12-03.zip). It includes the Power BI report, notebooks, source and cleaned datasets, exports, requirements, definitions, and project brief. The Power BI report in the archive is `SupplyChain360.pbix`.
 
 ## Updating the Power BI report
 
@@ -20,4 +24,4 @@ A Fabric workspace can also connect supported Power BI items to GitHub. That req
 
 ## Data handling
 
-The archive includes customer and order datasets. Keep this repository private and review its collaborator access before sharing it.
+This repository is public and includes customer and order datasets. Review the included data and repository access before sharing the project.
