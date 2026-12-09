@@ -2,6 +2,8 @@
 
 This public repository contains the Supply Chain 360 project snapshot from Dropbox.
 
+[Open the interactive logistics dashboard](https://pri-mej001.github.io/logistics/)
+
 ## Power BI dashboard preview
 
 ![Executive Overview dashboard in Power BI Desktop](Screenshot%202026-11-17%20205007.png)
