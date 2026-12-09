@@ -4,11 +4,11 @@ This public repository contains the Supply Chain 360 project snapshot from Dropb
 
 [Open the interactive logistics dashboard](https://pri-mej001.github.io/logistics/)
 
-## Power BI dashboard preview
+## Live dashboard snapshot
 
-![Executive Overview dashboard in Power BI Desktop](Screenshot%202026-11-17%20205007.png)
+![Supply Chain 360 logistics analytics dashboard preview](dashboard-preview.svg)
 
-The Executive Overview presents key order, delivery, on-time performance and revenue metrics.
+This snapshot previews the dashboard’s order, delivery, payment and category views. Open the interactive dashboard to explore the historical data with animated charts and filters.
 
 ## Download the full project
 
